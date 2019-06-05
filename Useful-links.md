@@ -45,4 +45,4 @@ Response
 }
 ```
 
-GET https://www.strava.com/api/v3/athlete/activities With the bearer
+GET https://www.strava.com/api/v3/athlete/activities?per_page=200  With the bearer (200 is the maximum items per page)
