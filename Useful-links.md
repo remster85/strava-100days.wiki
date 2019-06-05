@@ -16,4 +16,4 @@
 * Token URL: https://www.strava.com/api/v3/oauth/token
  
 **API**
-* GET https://www.strava.com/api/v3/athlete/activities?per_page=200  With the bearer (200 is the maximum items per page)
+* https://www.strava.com/api/v3/athlete/activities?per_page=200  With the bearer (200 is the maximum items per page)
