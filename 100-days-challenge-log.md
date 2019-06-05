@@ -7,5 +7,5 @@ Day 0 3rd of June 2019
 - Register API client and activities endpoint was consumed.
 
 Day 1 
-- Creation of the github repository (log and wiki)
+- Creation of the github repository (log and wiki) 
 - Identification of Flow to get data for activities
