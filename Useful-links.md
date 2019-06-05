@@ -5,11 +5,17 @@
 * https://developers.strava.com/docs : How to use the api
 * https://www.strava.com/settings/api : Api client management
 
-**Endpoints**
+**Social**
+* https://twitter.com/Strava
+* https://twitter.com/StravaEng  
+* https://medium.com/strava-engineering
+* https://strava.simplecast.com
+
+**Technical Endpoints**
 * Authorization URL: https://www.strava.com/api/v3/oauth/authorize
 * Token URL: https://www.strava.com/api/v3/oauth/token
  
-Flow Example  
+**Flow Example**
 
 1) https://www.strava.com/oauth/authorize?client_id=16923&response_type=code&redirect_uri=http://strava.com&approval_prompt=force&scope=activity:read
 2) POST https://www.strava.com/api/v3/oauth/token?type=authorization_code&code=2cabc976b844508e9ff2bc6cb7c44841ec086b73&redirect_uri=strava.com&client_id=16923&client_secret=XXX
