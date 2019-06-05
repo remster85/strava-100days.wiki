@@ -1,15 +1,11 @@
-**Strava**
-* https://labs.strava.com  Homepage with examples
-* https://developers.strava.com/playground : Swagger
-* https://developers.strava.com/docs/reference : Endpoints documentation
-* https://developers.strava.com/docs : How to use the api
-* https://www.strava.com/settings/api : Api client management
-
 **Social**
 * https://twitter.com/Strava
 * https://twitter.com/StravaEng  
 * https://medium.com/strava-engineering
 * https://strava.simplecast.com
+
+**Strava API**
+* [See wiki page](https://github.com/remster85/strava-100days/wiki/Get-Data-using-strava-API)
 
 **Technical Endpoints**
 * Authorization URL: https://www.strava.com/api/v3/oauth/authorize
