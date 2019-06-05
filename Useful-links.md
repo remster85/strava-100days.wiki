@@ -9,4 +9,4 @@
 * Authorization URL: https://www.strava.com/api/v3/oauth/authorize
 * Token URL: https://www.strava.com/api/v3/oauth/token
  
-Example https://www.strava.com/oauth/authorize?client_id=16923&response_type=code&redirect_uri=http://strava.com&approval_prompt=force&scope=read_permission
+Example https://www.strava.com/oauth/authorize?client_id=16923&response_type=code&redirect_uri=http://strava.com&approval_prompt=force&scope=activity:read
