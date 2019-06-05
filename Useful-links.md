@@ -3,6 +3,7 @@
 * https://twitter.com/StravaEng  
 * https://medium.com/strava-engineering
 * https://strava.simplecast.com
+* https://support.strava.com/hc/en-us/community/topics
 
 **Strava API**
 * [See wiki page](https://github.com/remster85/strava-100days/wiki/Get-Data-using-strava-API)
