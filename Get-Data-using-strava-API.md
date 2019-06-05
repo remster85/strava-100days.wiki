@@ -1,3 +1,8 @@
+**General Links**
+* https://developers.strava.com/playground : Swagger
+* https://developers.strava.com/docs/reference : Endpoints documentation
+* https://developers.strava.com/docs : How to use the api
+* https://www.strava.com/settings/api : Api client management
 
 **Technical Endpoints**
 * Authorization URL: https://www.strava.com/api/v3/oauth/authorize
