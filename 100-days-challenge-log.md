@@ -8,4 +8,4 @@ Day 0 3rd of June 2019
 
 Day 1 
 - Creation of the github repository (log and wiki) 
-- Identification of Flow to get data for activities
+- Oauth2 Flow identification to get data for activities
