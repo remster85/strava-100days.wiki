@@ -15,8 +15,10 @@ Day 2
 - Creation of github project 
 - Heatmap lookup
 
-Day 5-6
+Day 3
 - Setup Angular 8 white app with angular cli 
 - Setup Highchart 
+
+Day 4
 - Creation of a Data Service with data snapshot 
 - Creation of a Pie visualization of runs week days 
