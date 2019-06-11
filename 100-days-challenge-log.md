@@ -26,4 +26,4 @@ Day 4
 Day 5
 - Creation of an Azure plan on Windows / node 10.0
 - Install nvm to manage node version locally
-- Deployment of the web app to Azure from Visual studio code with the azure app service extension
+- Deployment of the web app to Azure from Visual studio code with the azure app service extension http://remi-azure-sample.azurewebsites.net/
