@@ -7,12 +7,11 @@ Day 0 3rd of June 2019
 - Register API client and test of the activities endpoint.
 
 Day 1 
-- Creation of the github repository (log and wiki) 
+- Creation of the github repository (logs and wiki) 
 - Oauth2 Flow identification to get data for activities
 
 Day 2
 - Data collection for activities
-- Creation of github project 
 - Heatmap lookup
 
 Day 3
