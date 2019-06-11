@@ -22,3 +22,8 @@ Day 3
 Day 4
 - Creation of a Data Service with data snapshot 
 - Creation of a Pie visualization of runs week days 
+
+Day 5
+- Creation of an Azure plan on Windows / node 10.0
+- Install nvm to manage node version locally
+- Deployment of the web app to Azure from Visual studio code with the azure app service extension
