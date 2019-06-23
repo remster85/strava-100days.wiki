@@ -31,4 +31,4 @@ Day 6
 - Create of an Azure Function exposed as API to hold data https://stravaactivities.azurewebsites.net/api/ActivitiesSample
 - Add Cors to the function response headers
 - Subscribe to the API from the front-end and retrieves data into the highchart
-- Create a blog on https://dev.to/remster85.  See [first article](https://dev.to/remster85/first-week-of-100-days-of-code-hoi)
+- Create a blog on https://dev.to/remster85.  See the [first article](https://dev.to/remster85/first-week-of-100-days-of-code-hoi)
