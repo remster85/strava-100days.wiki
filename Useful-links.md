@@ -14,3 +14,10 @@
  
 **API**
 * https://www.strava.com/api/v3/athlete/activities?per_page=200  With the bearer (200 is the maximum items per page)
+
+**Links that helped me a lot**
+- https://github.com/Azure/azure-functions-python-worker/issues/238
+- https://github.com/gevgeny/angular2-highcharts/issues/25
+- https://github.com/highcharts/highcharts-angular/issues/11
+
+
