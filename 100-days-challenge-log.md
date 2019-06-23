@@ -23,6 +23,11 @@ Day 4
 - Creation of a Pie visualization of runs week days 
 
 Day 5
-- Creation of an Azure plan on Windows / node 10.0
+- Create an Azure App Service plan on Windows / node 10.0
 - Install nvm to manage node version locally
-- Deployment of the web app to Azure from Visual studio code with the azure app service extension http://remi-azure-sample.azurewebsites.net/
+- Deploy a web app to Azure App Service from Visual studio code with the azure app service extension http://remstrava.azurewebsites.net
+
+Day 6
+- Create of an Azure Function exposed as API to hold data https://stravaactivities.azurewebsites.net/api/ActivitiesSample
+- Add Cors to the function response headers
+- Subscribe to the API from the front-end and retrieves data into the highchart.
