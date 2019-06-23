@@ -19,5 +19,5 @@
 - https://github.com/Azure/azure-functions-python-worker/issues/238
 - https://github.com/gevgeny/angular2-highcharts/issues/25
 - https://github.com/highcharts/highcharts-angular/issues/11
-
+- https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer
 
