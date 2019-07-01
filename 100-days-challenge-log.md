@@ -32,3 +32,6 @@ Day 6
 - Add Cors to the function response headers
 - Subscribe to the API from the front-end and retrieves data into the highchart
 - Create a blog on https://dev.to/remster85.  See the [first article](https://dev.to/remster85/first-week-of-100-days-of-code-hoi)
+
+Day 7
+- Create an azure logic app to frequently retrieve data from the strava api using the refresh token and store it into an azure blob storage
