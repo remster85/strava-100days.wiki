@@ -35,3 +35,8 @@ Day 6
 
 Day 7
 - Create an azure logic app to frequently retrieve data from the strava api using the refresh token and store it into an azure blob storage
+
+Day 8
+- Enhance the logic app to retrieve multiple activities pages using the until bloc.
+- Retrieve the multiple blob storage files from the azure storage container and exposes it as API using DotNet.
+
