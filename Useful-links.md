@@ -20,4 +20,7 @@
 - https://github.com/gevgeny/angular2-highcharts/issues/25
 - https://github.com/highcharts/highcharts-angular/issues/11
 - https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer
+- https://docs.microsoft.com/en-us/azure/visual-studio/vs-storage-aspnet5-getting-started-blobs
+
+
 
