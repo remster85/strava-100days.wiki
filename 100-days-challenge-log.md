@@ -40,3 +40,7 @@ Day 8
 - Enhance the logic app to retrieve multiple activities pages using the until bloc.
 - Retrieve the multiple blob storage files from the azure storage container and exposes it as API using DotNet.
 
+Day 9
+- Import bootstrap for the front end 
+- Use app settings from azure to remove secret from source code 
+
