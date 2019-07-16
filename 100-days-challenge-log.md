@@ -44,3 +44,6 @@ Day 9
 - Import bootstrap for the front end 
 - Use app settings from azure to remove secret from source code 
 
+Day 10
+- Add Activities Per Hour Bar visualisation 
+- Homepage Data visualization management
