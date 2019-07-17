@@ -47,3 +47,6 @@ Day 9
 Day 10
 - Add Activities Per Hour Bar visualisation 
 - Homepage Data visualization management
+
+Day 11
+- Add Chatbot
