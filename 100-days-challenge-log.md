@@ -52,4 +52,10 @@ Day 11
 - Add Chatbot
 
 Day 12
-- Chatbot : Get Mileage Info 
+- Chatbot : Get Mileage 
+
+Day 13
+- Setup new laptop
+
+Day 14
+- Add Activities Detail View for PieChart and BarChart with links to Strava Activities 
