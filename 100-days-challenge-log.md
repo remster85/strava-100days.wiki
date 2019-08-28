@@ -49,19 +49,19 @@ Day 10
 - Homepage Data visualization management
 
 Day 11
-- Add Chatbot
+- Add Chatbot Azure Bot Service
 
 Day 12
 - Chatbot : Get Mileage 
 
 Day 13
-- Setup new laptop
+- Setup new laptop (asus zenbook)
 
 Day 14
 - Add Activities Detail View for PieChart and BarChart with links to Strava Activities 
 
 Day 15
-- Integration Facebook Messenger (did not work)
+- Bot Integration Facebook Messenger (did not work)
 
 Day 16
-- Integration Slack (worked 👍 )
+- Bot Integration Slack (worked 👍 )
