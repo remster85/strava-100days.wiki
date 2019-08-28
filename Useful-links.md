@@ -13,7 +13,11 @@
 * Token URL: https://www.strava.com/api/v3/oauth/token
  
 **API**
-* https://www.strava.com/api/v3/athlete/activities?per_page=200  With the bearer (200 is the maximum items per page)
+- https://www.strava.com/api/v3/athlete/activities?per_page=200  With the bearer (200 is the maximum items per page)
+
+**Bots**
+- https://api.slack.com/apps
+
 
 **Links that helped me a lot**
 - https://github.com/Azure/azure-functions-python-worker/issues/238
@@ -21,6 +25,7 @@
 - https://github.com/highcharts/highcharts-angular/issues/11
 - https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer
 - https://docs.microsoft.com/en-us/azure/visual-studio/vs-storage-aspnet5-getting-started-blobs
+- https://docs.microsoft.com/en-us/azure/bot-service/bot-service-channel-connect-slack?view=azure-bot-service-4.0
 
 
 
