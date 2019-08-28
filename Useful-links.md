@@ -17,6 +17,7 @@
 
 **Bots**
 - https://api.slack.com/apps
+- https://developers.facebook.com/apps  
 
 
 **Links that helped me a lot**
