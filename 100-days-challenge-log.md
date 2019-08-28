@@ -59,3 +59,9 @@ Day 13
 
 Day 14
 - Add Activities Detail View for PieChart and BarChart with links to Strava Activities 
+
+Day 15
+- Integration Facebook Messenger (did not work)
+
+Day 16
+- Integration Slack (worked 👍 )
