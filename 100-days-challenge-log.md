@@ -65,3 +65,11 @@ Day 15
 
 Day 16
 - Bot Integration Slack (worked 👍 )
+
+Day 17
+- Remstrava Running Reminder Bot
+
+Day 18
+- Remstrava Running Reminder Bot on AWS Lambda
+- Bot Triggered every morning from AWS CloudWatch
+
