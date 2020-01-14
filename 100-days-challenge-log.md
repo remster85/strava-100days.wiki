@@ -73,3 +73,6 @@ Day 18
 - Remstrava Running Reminder Bot on AWS Lambda
 - Bot Triggered every morning from AWS CloudWatch
 
+Day 19
+- Fixed the platform 
+
