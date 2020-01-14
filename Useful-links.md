@@ -27,6 +27,7 @@
 - https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer
 - https://docs.microsoft.com/en-us/azure/visual-studio/vs-storage-aspnet5-getting-started-blobs
 - https://docs.microsoft.com/en-us/azure/bot-service/bot-service-channel-connect-slack?view=azure-bot-service-4.0
+- https://remstrava2020.scm.azurewebsites.net/ (notice the scm)
 
 
 
