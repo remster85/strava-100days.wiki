@@ -76,3 +76,9 @@ Day 18
 Day 19
 - Fixed the platform 
 
+Day 20
+- Dockerize front end
+- Creation of container registry on azure
+- Push Local image to azure container registry using Azure Cli
+
+
