@@ -22,7 +22,7 @@
 **Azure**
 - https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-docker-cli
 - https://docs.microsoft.com/en-us/azure/aks/tutorial-kubernetes-deploy-cluster
-
+- https://docs.microsoft.com/en-us/azure/aks/cluster-container-registry-integration#configure-acr-integration-for-existing-aks-clusters
 
 **Links that helped me a lot**
 - https://github.com/Azure/azure-functions-python-worker/issues/238
