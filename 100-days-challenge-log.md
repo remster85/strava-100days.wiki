@@ -81,4 +81,7 @@ Day 20
 - Creation of container registry on azure
 - Push Local image to azure container registry using Azure Cli
 
+Day 21
+- Create Kubernetes Cluster on AKS
+- Deploy Front End Azure image to AKS
 
