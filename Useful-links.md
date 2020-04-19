@@ -19,6 +19,10 @@
 - https://api.slack.com/apps
 - https://developers.facebook.com/apps  
 
+**Azure**
+- https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-docker-cli
+- https://docs.microsoft.com/en-us/azure/aks/tutorial-kubernetes-deploy-cluster
+
 
 **Links that helped me a lot**
 - https://github.com/Azure/azure-functions-python-worker/issues/238
