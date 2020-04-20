@@ -83,5 +83,5 @@ Day 20
 
 Day 21
 - Create Kubernetes Cluster on AKS
-- Deploy Front End Azure image to AKS
+- Deploy Front End Azure image to AKS With DNS http://remstrava.westus.cloudapp.azure.com
 
