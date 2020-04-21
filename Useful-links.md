@@ -24,6 +24,7 @@
 - https://docs.microsoft.com/en-us/azure/aks/tutorial-kubernetes-deploy-cluster
 - https://docs.microsoft.com/en-us/azure/aks/cluster-container-registry-integration#configure-acr-integration-for-existing-aks-clusters
 - https://docs.microsoft.com/en-us/azure/aks/static-ip
+- https://aex.dev.azure.com 
 
 **Links that helped me a lot**
 - https://github.com/Azure/azure-functions-python-worker/issues/238
