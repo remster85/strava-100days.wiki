@@ -27,6 +27,10 @@
 - https://aex.dev.azure.com 
 - https://docs.microsoft.com/en-us/azure/aks/ingress-own-tls
 
+**TLS**
+- https://cert-manager.io/docs/concepts/certificate
+
+
 **Links that helped me a lot**
 - https://github.com/Azure/azure-functions-python-worker/issues/238
 - https://github.com/gevgeny/angular2-highcharts/issues/25
@@ -40,4 +44,5 @@
 - https://stackoverflow.com/questions/54042971/error-creating-service-account-using-helm-on-kubernetes
 - https://github.com/helm/helm/issues/3055
 - https://github.com/jetstack/cert-manager/issues/2773
+
 
