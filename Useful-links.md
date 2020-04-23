@@ -39,4 +39,5 @@
 - https://mohamedradwan.com/2019/06/05/how-to-solve-forbidden-user-error-kubernetes-web-dashboard-for-kubernetes-clusters/
 - https://stackoverflow.com/questions/54042971/error-creating-service-account-using-helm-on-kubernetes
 - https://github.com/helm/helm/issues/3055
+- https://github.com/jetstack/cert-manager/issues/2773
 
