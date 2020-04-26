@@ -97,3 +97,6 @@ Day 24
 
 Day 25
 - Configure Webhook Strava
+- Setup Azure Event Hub to capture strava events 
+- Logic app refresh activities triggers from Azure Event Hub instead of daily timer
+
