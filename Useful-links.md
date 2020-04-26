@@ -26,6 +26,11 @@
 - https://docs.microsoft.com/en-us/azure/aks/static-ip
 - https://aex.dev.azure.com 
 - https://docs.microsoft.com/en-us/azure/aks/ingress-own-tls
+- https://shell.azure.com/
+
+**Kubernetes
+- https://docs.nginx.com/nginx-ingress-controller/configuration/ingress-resources/cross-namespace-configuration/
+- https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 
 **TLS**
 - https://cert-manager.io/docs/concepts/certificate
@@ -44,5 +49,5 @@
 - https://stackoverflow.com/questions/54042971/error-creating-service-account-using-helm-on-kubernetes
 - https://github.com/helm/helm/issues/3055
 - https://github.com/jetstack/cert-manager/issues/2773
-
+- https://github.com/jetstack/cert-manager/issues/2209
 
