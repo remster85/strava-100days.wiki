@@ -29,7 +29,7 @@
 - https://shell.azure.com/
 -  az aks browse --resource-group remstravaactivities  --name remstrava
 
-**Kubernetes
+**Kubernetes**
 - https://docs.nginx.com/nginx-ingress-controller/configuration/ingress-resources/cross-namespace-configuration/
 - https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 
