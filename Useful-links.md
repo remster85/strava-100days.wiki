@@ -29,6 +29,7 @@
 - https://docs.microsoft.com/en-us/azure/aks/ingress-own-tls
 - https://shell.azure.com/
 -  az aks browse --resource-group remstravaactivities  --name remstrava
+- https://pypi.org/project/azure-eventhub
 
 **Kubernetes**
 - https://docs.nginx.com/nginx-ingress-controller/configuration/ingress-resources/cross-namespace-configuration/
