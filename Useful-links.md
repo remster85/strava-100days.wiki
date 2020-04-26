@@ -11,6 +11,7 @@
 **Technical Endpoints**
 * Authorization URL: https://www.strava.com/api/v3/oauth/authorize
 * Token URL: https://www.strava.com/api/v3/oauth/token
+* Webhook https://developers.strava.com/docs/webhooks 
  
 **API**
 - https://www.strava.com/api/v3/athlete/activities?per_page=200  With the bearer (200 is the maximum items per page)
