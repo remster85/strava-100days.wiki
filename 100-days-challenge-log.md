@@ -89,6 +89,11 @@ Day 22
 - Create new repository https://github.com/remster85/remstrava-frontend  
 - Configure Azure pipeline  
 
-Day 23,24
+Day 23  
+- Workshop https://docs.microsoft.com/en-us/learn/modules/aks-workshop  
+
+Day 24
 - Configure SSL on http://remstrava.westus.cloudapp.azure.com
 
+Day 25
+- Configure Webhook Strava
