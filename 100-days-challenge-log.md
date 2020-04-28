@@ -87,7 +87,7 @@ Day 21
 
 Day 22
 - Create new repository https://github.com/remster85/remstrava-frontend  
-- Configure Azure pipeline  
+- Configure Azure pipeline for the front-end
 
 Day 23  
 - Workshop https://docs.microsoft.com/en-us/learn/modules/aks-workshop  
@@ -100,3 +100,6 @@ Day 25
 - Setup Azure Event Hub to capture strava events 
 - Logic app refresh activities triggers from Azure Event Hub instead of daily timer
 
+Day 26
+- Create new repository https://github.com/remster85/remstrava-backend  
+- Configure Azure pipeline for the api activities
