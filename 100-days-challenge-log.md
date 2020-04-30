@@ -103,3 +103,6 @@ Day 25
 Day 26
 - Create new repository https://github.com/remster85/remstrava-backend  
 - Configure Azure pipeline for the api activities
+
+Day 27
+- Configure Azure pipeline for the api remstrava webhook to get notified from new activities
