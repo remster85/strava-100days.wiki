@@ -54,4 +54,5 @@
 - https://github.com/jetstack/cert-manager/issues/2773
 - https://github.com/jetstack/cert-manager/issues/2209
 - https://github.com/MicrosoftDocs/azure-docs/issues/18204
+- https://github.com/streamlit/streamlit/issues/819
 
