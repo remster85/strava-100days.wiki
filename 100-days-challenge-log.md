@@ -106,3 +106,6 @@ Day 26
 
 Day 27
 - Configure Azure pipeline for the api remstrava webhook to get notified from new activities
+
+Day 28
+- Blog article https://dev.to/remster85/25-days-into-the-100daysofcode-challenge-5fmk
