@@ -109,3 +109,11 @@ Day 27
 
 Day 28
 - Blog article https://dev.to/remster85/25-days-into-the-100daysofcode-challenge-5fmk
+
+Day 29 (not related to strava)
+- Amend uvicorn to enable to pass a password to decrypt ssl key  
+https://github.com/encode/uvicorn/pull/776
+
+Day 30 (not related to strava)
+- Amend uvicorn documentation
+https://github.com/encode/uvicorn/pull/839 
