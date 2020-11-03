@@ -117,3 +117,6 @@ https://github.com/encode/uvicorn/pull/776
 Day 30 (not related to strava)
 - Amend uvicorn documentation
 https://github.com/encode/uvicorn/pull/839 
+
+Day 31
+- Monitor your servers by collecting metrics from the system and services running on the server #ops https://www.elastic.co/guide/en/beats/metricbeat/6.8/view-kibana-dashboards.html
