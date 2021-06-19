@@ -118,7 +118,10 @@ Day 29
 
 Need an architecture schema to understand the app
 
-
+Day 30
+- Reconfigure remstrava frontend to be accessible externally (the registry container defined in azure pipeline was not correct)
+- Define Load Balancer
+- Apply DNS Label to the public IP address
 
 
 
