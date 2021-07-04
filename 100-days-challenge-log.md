@@ -123,6 +123,14 @@ Day 30
 - Define Load Balancer
 - Apply DNS Label to the public IP address
 
+Day 31
+- Fix remstrava webhook
+
+Day 32
+- Architecture schema
+
+
+
 
 
 Other 
