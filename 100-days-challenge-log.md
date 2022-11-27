@@ -129,6 +129,8 @@ Day 31
 Day 32
 - Architecture schema
 
+Day 33 27th of Nov 2022
+- Fix remstrava activities api  
 
 
 
